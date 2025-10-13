@@ -116,7 +116,7 @@ class Example extends Base
 			'wp/v2',
 			'reviews',
 			array(
-				'methods'  => \WP_REST_Server::READABLE,
+				'methods'  => 'GET',
 				'callback' => array($this, 'reviews'),
 			)
 		);
@@ -247,7 +247,7 @@ class Example extends Base
 		$transient->initialize();
 		$data = $transient->transient_caching_reviews($api_key, $place_id);
 
-		return $data->reviews ?? [];
+		return $data->reviews ?? [""];
 	}
 
 	/**

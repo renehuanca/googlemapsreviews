@@ -12,6 +12,7 @@ import './styles/settings.scss';
         const button = $('#updateReviewsButton');
         const apiUrl = button.data('api-url');
 
+        console.log('api url: ',apiUrl)
         if (!apiUrl) return;
 
         fetch(apiUrl)
@@ -26,6 +27,31 @@ import './styles/settings.scss';
                 const { total_searches_left } = reviews;
                 $('#updateNowTotal').text(total_searches_left);
                 $('.card-update__error').empty();
+
+                // console.log("update account status")
+            })
+            .catch(err => {
+                console.error(err);
+                $('.card-update__error').html('<p>Your API key is not correct.</p>');
+            });
+    };
+
+    const fetchUpdateReviews = () => {
+        const button = $('#updateReviewsButton');
+        const apiUrl = button.data('api-url-update-reviews');
+
+        if (!apiUrl) return;
+
+        fetch(apiUrl)
+            .then(res => res.json())
+            .then(reviews => {
+                if (!reviews) {
+                    $('.card-update__error').html('<p>Could not be updated.</p>');
+                    return;
+                }
+
+                // console.log("update reviews")
+
             })
             .catch(err => {
                 console.error(err);
@@ -36,7 +62,11 @@ import './styles/settings.scss';
     $( () => {
         $('#tabs').tabs();
 
-        $('#updateReviewsButton').click(fetchReviews);
+
+        $('#updateReviewsButton').click( function () {
+            fetchReviews()
+            fetchUpdateReviews()
+        });
 
         fetchReviews();
     });

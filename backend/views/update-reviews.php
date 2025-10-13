@@ -11,7 +11,7 @@
 					id="updateReviewsButton"
 					class="card-update__button"
 					data-api-url="<?php echo esc_url(rest_url('wp/v2/account')); ?>"
-					data-api-url="<?php echo esc_url(rest_url('wp/v2/update-reviews')); ?>">
+					data-api-url-update-reviews="<?php echo esc_url(rest_url('wp/v2/update-reviews')); ?>">
 					Update Now
 				</button>
 
