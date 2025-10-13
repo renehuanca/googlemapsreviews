@@ -7,11 +7,11 @@
  * @license   GPL 2.0+
  * @link      https://digitalmarketingnewjersey.us/
  *
- * Plugin Name:     GoogleMapsReviews
- * Plugin URI:      @TODO
- * Description:     @TODO
+ * Plugin Name:     Google Maps Reviews
+ * Plugin URI:      https://github.com/renehuanca/googlemapsreviews
+ * Description:     A WordPress plugin that allows you to integrate and display Google Maps reviews directly on your website, making it easier to showcase customer feedback.
  * Version:         1.0.0
- * Author:          René Huanca
+ * Author:          Openfs - LLM
  * Author URI:      https://digitalmarketingnewjersey.us/
  * Text Domain:     googlemapsreviews
  * License:         GPL 2.0+

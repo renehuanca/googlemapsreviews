@@ -28,8 +28,8 @@ class Pointers extends Base {
 	public function initialize() {
 		parent::initialize();
 
-		new \PointerPlus( array( 'prefix' => G_TEXTDOMAIN ) );
-		\add_filter( G_TEXTDOMAIN . '-pointerplus_list', array( $this, 'custom_initial_pointers' ), 10, 2 );
+		// new \PointerPlus( array( 'prefix' => G_TEXTDOMAIN ) );
+		// \add_filter( G_TEXTDOMAIN . '-pointerplus_list', array( $this, 'custom_initial_pointers' ), 10, 2 );
 	}
 
 	/**
