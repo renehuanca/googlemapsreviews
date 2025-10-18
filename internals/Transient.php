@@ -105,7 +105,7 @@ class Transient extends Base
 			$key,
 			static function () use ($api_key, $place_id) {
 				// If there's no cached version we ask
-				$response = \wp_remote_get("https://serpapi.com/search.json?data_id={$place_id}&engine=google_maps_reviews&hl=en&sort_by=newestFirst&api_key={$api_key}");
+				$response = \wp_remote_get("https://serpapi.com/search.json?place_id={$place_id}&engine=google_maps_reviews&hl=en&sort_by=newestFirst&api_key={$api_key}");
 
 				if (\is_wp_error($response)) {
 					// In case API is down we return an empty object
