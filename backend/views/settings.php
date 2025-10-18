@@ -24,6 +24,9 @@
 				'id'      => 'api_key',
 				'type'    => 'text',
 				'default' => '',
+				'attributes' => array(
+					'type' => 'password', // 👈 Forzamos manualmente el tipo
+				),
 			)
 		);
 		$cmb->add_field(
@@ -54,8 +57,6 @@
 
 		cmb2_metabox_form(G_TEXTDOMAIN . '_options', G_TEXTDOMAIN . '-settings');
 		?>
-		<?php
-		require_once plugin_dir_path(__FILE__) . 'right-column.php';
-		?>
+		<?php require plugin_dir_path(__FILE__) . 'right-column.php'; ?>
 	</div>
 </div>
